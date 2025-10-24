@@ -27,7 +27,7 @@ def main():
             | question_owner  | qo123        | Captures and edits questions' priority                                                            |
             | decision_maker  | dm123        |  Captures questions and decides the status changes for each question from inception to resolution |
             | product_owner   | po123        | Captures and reviews questions, adjusts priority, and links business objectives                   |
-            | dev_user        | dev123       | Captures questions and discusses them from a technological standpoint                             |
+            | dev_user        | dev123       | Captures questions and discusses them from a technological standpoints                            |
         """)
         if authenticator and username:
             loged_in()
